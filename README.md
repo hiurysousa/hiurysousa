@@ -101,9 +101,10 @@ Antes da graduação, concluí um curso de **Análise de Dados na SoulCode Acade
 
 ## 🎓 Atividades Acadêmicas
 
-| Atividade | Evento | Resultado | Local | Ano |
-|---|---|---|---|---|
-| Maratona de Programação Aberta | ValeTech – Semana de Tecnologia do Vale do Jaguaribe | 🥈 2º lugar (trio) | IFCE – Campus Aracati | 2025 |
+| Atividade | Evento | Resultado | Local | Ano | Postagem |
+|---|---|---|---|---|---|
+| Maratona de Programação Aberta | ValeTech – Semana de Tecnologia do Vale do Jaguaribe | 🥇 1º lugar | IFCE – Campus Aracati | 2026 | <a href="https://lnkd.in/p/dmnfXMva" target="_blank">Ver no LinkedIn ↗</a> |
+| Maratona de Programação Aberta | ValeTech – Semana de Tecnologia do Vale do Jaguaribe | 🥈 2º lugar (trio) | IFCE – Campus Aracati | 2025 | <a href="https://lnkd.in/p/dT6zngZF" target="_blank">Ver no LinkedIn ↗</a> |
 
 ---
 
