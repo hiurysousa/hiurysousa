@@ -38,8 +38,11 @@ Antes da graduação, concluí um curso de **Análise de Dados na SoulCode Acade
 ![Cisco](https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### 🎨 Design & Prototipagem
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+### 🤖 IA & Ferramentas de Agentes
+![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Hermes](https://img.shields.io/badge/Hermes-6D28D9?style=for-the-badge&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-1F2937?style=for-the-badge&logo=openrouter&logoColor=white)
 
 ---
 
@@ -47,10 +50,11 @@ Antes da graduação, concluí um curso de **Análise de Dados na SoulCode Acade
 
 - 🏗️ **Engenharia de Dados** — pipelines, modelagem e arquitetura
 - 🐍 **Python avançado** — POO, estruturas de dados, automatização
+- 🤖 **Inteligência Artificial** — LLMs, RAG, Fine-Tuning, engenharia de prompts e orquestração de agentes
 
 ---
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 ### 📊 Dashboard de Processos de Recrutamento
 > Automação de extração e visualização de dados de processos seletivos.
@@ -59,12 +63,12 @@ Antes da graduação, concluí um curso de **Análise de Dados na SoulCode Acade
 - Layout projetado no **Figma** e atualização agendada automática
 - Apresentado para stakeholders como entrega final da **SoulCode Academy**
 
-### 🏀 Análise Exploratória — NBA
-> Projeto de análise e visualização de dados sobre a NBA.
-- Exploração de dados históricos com Python e Pandas
-- Geração de insights através de análise exploratória (EDA)
-- Visualizações desenvolvidas para comunicar padrões e tendências da liga
-- Projeto com foco em aplicação prática de técnicas de análise de dados
+### 🧠 [PUD.AI](https://github.com/hiurysousa/pud.ai)
+> Aplicativo mobile gamificado que transforma os PUDs de Ciência da Computação do IFCE em quizzes personalizados por disciplina e nível.
+- Backend em **FastAPI** com orquestração de agentes (**Agno**) e modelos via **OpenRouter**
+- Arquitetura **RAG** com **PyPDF** para fundamentar cada questão na ementa oficial e evitar alucinações
+- Aplicativo mobile em **React Native + Expo + TypeScript** com **Firebase Auth** e **Cloud Firestore**
+- Sistema de progresso, XP, conquistas e ranking — desenvolvido em trio no **IFCE – Campus Aracati**
 
 ---
 
